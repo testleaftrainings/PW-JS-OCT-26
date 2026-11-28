@@ -1,0 +1,159 @@
+{
+  "info": {
+    "_postman_id": "f8d9ed87-26e6-471f-93ad-bcb37ab29416",
+    "name": "Salesforce_PWOct26",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "44448055",
+    "_collection_link": "https://go.postman.co/collection/44448055-f8d9ed87-26e6-471f-93ad-bcb37ab29416?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "GenerateToken",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "grant_type",
+              "value": "client_credentials"
+            },
+            {
+              "key": "client_id",
+              "value": "3MVG9GCMQoQ6rpzSDKOGx1ooCK430UC.hqOzSUQgPP_YoeIq13SapwZqeyaLW6X1oB7Wfr99uR6fjX9xChYIl"
+            },
+            {
+              "key": "client_secret",
+              "value": "22973DF9D653C76435778BA1C97AB4093F8255B13BCD503F72F3026F1EC68ADE"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://orgfarm-626247aec2-dev-ed.develop.my.salesforce.com/services/oauth2/token",
+          "protocol": "https",
+          "host": [
+            "orgfarm-626247aec2-dev-ed",
+            "develop",
+            "my",
+            "salesforce",
+            "com"
+          ],
+          "path": [
+            "services",
+            "oauth2",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "CreateLead",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "00DdL00000iBUEL!AQEAQP3na1n6ga6eP7x.npL93nudiPsp5XCXDxN9LyifMPxiBwOBKm4tY1rAa7rjtNhUVLXJmZl2v9YvWpqcOQzwylaf_hz5",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"LastName\":\"Ravindran\",\r\n    \"Company\":\"Salesforce\",\r\n    \"Phone\":\"7987878\"\r\n    \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://orgfarm-626247aec2-dev-ed.develop.my.salesforce.com/services/data/v65.0/sobjects/Lead/",
+          "protocol": "https",
+          "host": [
+            "orgfarm-626247aec2-dev-ed",
+            "develop",
+            "my",
+            "salesforce",
+            "com"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v65.0",
+            "sobjects",
+            "Lead",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "RetreiveLead",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "00DdL00000iBUEL!AQEAQP3na1n6ga6eP7x.npL93nudiPsp5XCXDxN9LyifMPxiBwOBKm4tY1rAa7rjtNhUVLXJmZl2v9YvWpqcOQzwylaf_hz5",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://orgfarm-626247aec2-dev-ed.develop.my.salesforce.com/services/data/v65.0/sobjects/Lead/00QdL00000kvyubUAA",
+          "protocol": "https",
+          "host": [
+            "orgfarm-626247aec2-dev-ed",
+            "develop",
+            "my",
+            "salesforce",
+            "com"
+          ],
+          "path": [
+            "services",
+            "data",
+            "v65.0",
+            "sobjects",
+            "Lead",
+            "00QdL00000kvyubUAA"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "bearer_token_0ozj",
+      "secret": true
+    },
+    {
+      "key": "salesforce_access_token_10uh",
+      "secret": true
+    }
+  ]
+}
