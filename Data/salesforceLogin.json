@@ -1,0 +1,416 @@
+{
+  "cookies": [
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1828082387.165355,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1828082387.165597,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "BrowserId",
+      "value": "l5r7LfFQEfGSSL_Q0i83Lg",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1828082387.165682,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1828082387.501571,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:0",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": 1828082387.501685,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session",
+      "value": "1796546387538",
+      "domain": "login.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "gtm_session_start",
+      "value": "1796546388253",
+      "domain": "c.salesforce.com",
+      "path": "/",
+      "expires": 1796548188,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "rememberUn",
+      "value": "false",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1801730388.919244,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "inst",
+      "value": "APP_fj",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "com.salesforce.LocaleInfo",
+      "value": "us",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1801730388.919392,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oinfo",
+      "value": "c3RhdHVzPUZSRUUmdHlwZT0zJm9pZD0wMERmajAwMDAwcjFvMTM=",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1801730388.919474,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "disco",
+      "value": "fj:00Dfj00000r1o13:005fj00000TkwWX:3",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "autocomplete",
+      "value": "1",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1801730389.258162,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid",
+      "value": "00Dfj00000r1o13!AQEAQM8jq665pJV8O9UjllkAaM8pr5WSstcX.6IuxwC4XBENDqKfW6NnySHOFyK_lhQ1ck0mhmwevlMqPCgYNEbIBJxlx7si",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid_Client",
+      "value": "j00000TkwWXj00000r1o13",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "clientSrc",
+      "value": "183.82.26.27",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "oid",
+      "value": "00Dfj00000r1o13",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.my.salesforce.com",
+      "path": "/",
+      "expires": 1828082389.258477,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_abck",
+      "value": "083C7308045AB28793A10C015164C7AD~-1~YAAQdkPHFzs+pCOiAQAAXGSCShErh+19Vc97Fjeh4XJakactHSmziDxpqIp3SADNmfDO3R8YzuRTW7f+PxGJykemreYmP5VsV4DU8d7IERh4PYybC0Z+Q+gsIYafSqGM6tLccMAezO/3QRQ1q3zj3QqMtwZ+6XmsjoCkGUYBysbthMfsFCXGRCvtFzWRgbcX+rw4PpnFTLeAIHEhFzIopyn4i5kv8ne/F9o40n21KmOfKH2A4er6a8+NDzPk50q90ZzGOAbFd5wT1puzv6VN+2fC9DRNRaiX/HXNU3deKtTODU5qRBKbxrpgnbgETfpG6T00m3rizmvT1ng2Rg5H5sElfvcdQUr9QQKx/EahR4+HgJzTq4mG5zBsEHWaZqqF4eZhIJ4AwLz72sI0gYCEChPIMueRmWe8nXDG+3ibKPV0woGZv8xaQoB0pLsVS6PTAAJmUaV8Dp6+ra+J~-1~-1~-1~-1~-1",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1828082389.282155,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bm_sz",
+      "value": "92D0EB31CC82A0D46FD108B7FD4BCE6B~YAAQdkPHFzw+pCOiAQAAXGSCSgJ1U65FUMsr0wbBAZFcZlwOIoOsXlcDactfb0y4Uvz9dCJpxAec5gTMWrk7qTFwuNGFOKoi1F3wsa9r1Kvla3dDlISiU2Gg+WHgDNUjmernlXSP1sXq8W0dnlnmOq3Pc0jkme6DtoMCbAT5kjReSdGozbc/DhTwIGgfxaEUT8myzJILCcixUAUJZ1OByROHU8LAsPgKxo2+c9J/QoLxTZ+CW8d9w5aG58LDwom7qIl7VzQtd2VPiq/tT6Nl6sXIwJAId7efqVT3boJqFSFAuU32Q17VSgJL0J1m5HryMezz/ydzbI0dau07hAgJ0T7dUHRYDRiJ/mr0YkSuUyiz5iJCSUaJYHr5~3747905~3228466",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1796560788.282345,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "OTSessionTracking",
+      "value": "8e783e8c-0ad0-475d-8fca-4a03afa0a02a",
+      "domain": "c.salesforce.com",
+      "path": "/",
+      "expires": 1796632789,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sfdcConsent",
+      "value": "1%2C3%2C4",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1828082389,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "converting",
+      "value": "https://c.salesforce.com/login-messages/promos.html",
+      "domain": ".c.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "79eb100099b9a8bf",
+      "value": "3:false:.develop.my.salesforce.com",
+      "domain": ".develop.my.salesforce.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "OptanonConsent",
+      "value": "isGpcEnabled=0&datestamp=Sun+Dec+06+2026+14%3A09%3A50+GMT%2B0530+(India+Standard+Time)&version=202604.1.0&browserGpcFlag=0&isDntEnabled=0&isIABGlobal=false&hosts=&consentId=fd8279bb-783e-454a-987f-51e6914ef764&interactionCount=0&isAnonUser=1&prevHadToken=0&landingPath=https%3A%2F%2Fc.salesforce.com%2Flogin-messages%2Fpromos.html&groups=1%3A1%2C3%3A1%2C4%3A1",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1828082390,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "sfdc_lv2",
+      "value": "KxG83HBd4uKqruHyMU7VzONYnjxFcrWHeetkrbLnkVPftjjWTEN53IbjVVCKmfaUk=",
+      "domain": ".salesforce.com",
+      "path": "/",
+      "expires": 1828082401.988522,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": 1828082402.794594,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": 1828082402.794724,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "BrowserId",
+      "value": "oOSa__FQEfGYMpOoNtwGXA",
+      "domain": ".force.com",
+      "path": "/",
+      "expires": 1828082402.794784,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid",
+      "value": "00Dfj00000r1o13!AQEAQN07ARZalw7S2gpd_HObR7Ape6et5scrNZQonMLSeIg2G_s5Oc2IEgthPr6CJug.L045oSEbbeHlF_L2nvvjNLRWTXwo",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid_Client",
+      "value": "j00000TkwWXj00000r1o13",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "clientSrc",
+      "value": "183.82.26.27",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.file.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "inst",
+      "value": "APP_fj",
+      "domain": ".force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": 1828082403.915988,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "LSKey-c$CookieConsentPolicy",
+      "value": "0:1",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": 1828082403.916163,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid",
+      "value": "00Dfj00000r1o13!AQEAQOhVrcUpUdA75XNmVWwGC8JcF9J6cTNa2mCNKstPJ0dsPo5pYwt3BXrs4j0mACJYeK1X0FZsYF1ztN8QASW7ThyjA7yI",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sid_Client",
+      "value": "j00000TkwWXj00000r1o13",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "clientSrc",
+      "value": "183.82.26.27",
+      "domain": "orgfarm-46a0182118-dev-ed.develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "79eb100099b9a8bf",
+      "value": "3:false:.develop.lightning.force.com",
+      "domain": ".develop.lightning.force.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://orgfarm-46a0182118-dev-ed.develop.lightning.force.com",
+      "localStorage": [
+        {
+          "name": "$AuraClientService.token$one:one",
+          "value": "eyJub25jZSI6Il9sNlhidHQzb3U3ZGV6a3BBQ084VWRwbnBDTVp6ejF5VE51b05NczQ1YjBcdTAwM2QiLCJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiIsImtpZCI6IntcInRcIjpcIjAwRGZqMDAwMDAwMDAwMVwiLFwidlwiOlwiMDJHZmowMDAwMDAwMDFkXCIsXCJhXCI6XCJjYWltYW5zaWduZXJcIn0iLCJjcml0IjpbImlhdCJdLCJpYXQiOjE3OTY1NDY0MDQ1MTMsImV4cCI6MH0=..6KohU3YZJr67mcHk-qemdA59xNQp7fbpi1FKEIJE46Q="
+        },
+        {
+          "name": "GlobalValueProviders__MUTEX_X",
+          "value": "19506000004f80b7403a8068|1796546406290"
+        },
+        {
+          "name": "appContextId",
+          "value": "06mfj00000OcX3ZAAV"
+        },
+        {
+          "name": "GlobalValueProviders__MUTEX_Y",
+          "value": "19506000004f80b7403a8068|1796546406309"
+        }
+      ]
+    },
+    {
+      "origin": "https://c.salesforce.com",
+      "localStorage": [
+        {
+          "name": "ogs_uact",
+          "value": "{\"userId\":\"89c19b16-18dd-49ae-beb2-d2dafbf663b9\"}"
+        }
+      ]
+    }
+  ]
+}
